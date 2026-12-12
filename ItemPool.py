@@ -4,7 +4,7 @@ from BaseClasses import ItemClassification, Item
 
 from .data import Items, Locations
 from .data.Items import CoordData, EquipmentData, ProgressiveUpgradeData, ItemData
-from .Logic import GLITCH_LOGIC_HARD
+from .Logic import GLITCH_LOGIC_MEDIUM
 from .Rac2Options import Rac2Options, StartableCoords, StartingWeapons, VictoryConditions
 
 if TYPE_CHECKING:
