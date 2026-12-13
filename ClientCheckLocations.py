@@ -1,6 +1,6 @@
 from typing import Dict, TYPE_CHECKING
 
-from .Rac2Interface import PLANET_LIST_SIZE, INVENTORY_SIZE, NANOTECH_BOOST_MAX
+from .Rac2Interface import PLANET_LIST_SIZE, INVENTORY_SIZE, NANOTECH_BOOST_MAX, Rac2Planet
 from .TextManager import get_rich_item_name
 from .data import Planets, Locations, Items
 
@@ -137,6 +137,13 @@ async def handle_checked_location(ctx: 'Rac2Context'):
     for i, address in enumerate(range(nanotech_table_start, nanotech_table_start + NANOTECH_BOOST_MAX)):
         if i in NANOTECH_OFFSET_TO_LOCATION_ID and ctx.game_interface.pcsx2_interface.read_int8(address) == 1:
             cleared_locations.add(NANOTECH_OFFSET_TO_LOCATION_ID[i])
+
+    # check how many moonstones have been collected. Only do it on Grelbin or it will mark every moonstone as collected
+    if ctx.current_planet == Rac2Planet.Grelbin:
+        uncollected_moonstones_address: Any = ctx.game_interface.addresses.grelbin_uncollected_moonstones
+        uncollected_moonstones = ctx.game_interface.pcsx2_interface.read_int8(uncollected_moonstones_address)
+        for i in range(101 - uncollected_moonstones):
+            cleared_locations.add(Locations.GRELBIN_MOONSTONES[i].location_id)
 
     # Check all location flags defined on locations
     all_active_locations = Planets.get_all_active_locations(ctx.slot_data)

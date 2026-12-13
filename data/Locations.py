@@ -199,6 +199,8 @@ GRELBIN_MYSTIC_MORE_MOONSTONES = LocationData(191, "Grelbin: Mystic More Moonsto
 GRELBIN_ICE_PLAINS_PB = LocationData(192, "Grelbin: Ice Plains - Platinum Bolt", grelbin_ice_plains_pb_rule)
 GRELBIN_UNDERWATER_TUNNEL_PB = LocationData(193, "Grelbin: Underwater Tunnel - Platinum Bolt", grelbin_underwater_tunnel_pb_rule)
 GRELBIN_YETI_CAVE_PB = LocationData(194, "Grelbin: Yeti Cave - Platinum Bolt", grelbin_yeti_cave_pb_rule)
+GRELBIN_MOONSTONES = ([LocationData(400 + i, f"Grelbin: Moonstone {i}", enable_if=lambda options_dict: options_dict["moonstones_as_locations"]) for i in range(14)]
+                      + [LocationData(414 + i, f"Grelbin: Moonstone {i + 14}", grelbin_ice_plains_pb_rule, enable_if=lambda options_dict: options_dict["moonstones_as_locations"]) for i in range(87)])
 
 """ Yeedil """
 YEEDIL_DEFEAT_MUTATED_PROTOPET = LocationData(None, "Yeedil: Defeat Mutated Protopet", yeedil_defeat_mutated_protopet_rule)

@@ -92,6 +92,11 @@ class WeaponExperienceMultiplier(Range):
     default = 100
 
 
+class MoonstonesAsLocations(Toggle):
+    """Makes it so that every moonstone in Grelbin is a check."""
+    display_name = "Moonstones as Locations"
+
+
 class ExtraSpaceshipChallengeLocations(Toggle):
     """In the vanilla game, only the first challenge and the race challenge completed perfectly give an item as a
     reward. If enabled, this option makes all spaceship challenges reward an item on first completion."""
@@ -186,6 +191,7 @@ class Rac2Options(PerGameCommonOptions):
     free_challenge_selection: FreeChallengeSelection
     nanotech_xp_multiplier: NanotechExperienceMultiplier
     weapon_xp_multiplier: WeaponExperienceMultiplier
+    moonstones_as_locations: MoonstonesAsLocations
     extra_spaceship_challenge_locations: ExtraSpaceshipChallengeLocations
     extend_weapon_progression: ExtendWeaponProgression
     glitch_logic_difficulty: GlitchLogicDifficulty

@@ -76,6 +76,7 @@ class Addresses:
             self.loaded_flag: int = 0x1A7BE5
             self.highlighted_planets: int = 0x1A7BE8
             self.wupash_complete_flag: int = 0x1A7C01
+            self.grelbin_uncollected_moonstones: int = 0x1B1FB8
 
             # Pause state is at 0x1A8F00 on all planets except for Oozla where it's at 0x1A8F40.
             self.pause_state: int = 0x1A8F00

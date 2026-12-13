@@ -131,6 +131,7 @@ class Rac2World(World):
                     self.options.free_challenge_selection.value = slot_data["free_challenge_selection"]
                     self.options.nanotech_xp_multiplier.value = slot_data["nanotech_xp_multiplier"]
                     self.options.weapon_xp_multiplier.value = slot_data["weapon_xp_multiplier"]
+                    self.options.moonstones_as_locations.value = slot_data["moonstones_as_locations"]
                     self.options.extra_spaceship_challenge_locations.value = slot_data["extra_spaceship_challenge_locations"]
                     self.options.extend_weapon_progression.value = slot_data["extend_weapon_progression"]
                     self.options.glitch_logic_difficulty.value = slot_data["glitch_logic_difficulty"]
@@ -241,6 +242,7 @@ class Rac2World(World):
             "free_challenge_selection",
             "nanotech_xp_multiplier",
             "weapon_xp_multiplier",
+            "moonstones_as_locations",
             "extra_spaceship_challenge_locations",
             "extend_weapon_progression",
             "glitch_logic_difficulty",
