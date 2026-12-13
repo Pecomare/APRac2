@@ -97,6 +97,14 @@ class MoonstonesAsLocations(Toggle):
     display_name = "Moonstones as Locations"
 
 
+class MoonstoneCountPerCheck(Range):
+    """How many moonstones are required to complete a location."""
+    display_name = "Moonstone Count per Check"
+    range_start = 1
+    range_end = 10
+    default = 5
+
+
 class ExtraSpaceshipChallengeLocations(Toggle):
     """In the vanilla game, only the first challenge and the race challenge completed perfectly give an item as a
     reward. If enabled, this option makes all spaceship challenges reward an item on first completion."""
@@ -192,6 +200,7 @@ class Rac2Options(PerGameCommonOptions):
     nanotech_xp_multiplier: NanotechExperienceMultiplier
     weapon_xp_multiplier: WeaponExperienceMultiplier
     moonstones_as_locations: MoonstonesAsLocations
+    moonstone_count_per_check: MoonstoneCountPerCheck
     extra_spaceship_challenge_locations: ExtraSpaceshipChallengeLocations
     extend_weapon_progression: ExtendWeaponProgression
     glitch_logic_difficulty: GlitchLogicDifficulty

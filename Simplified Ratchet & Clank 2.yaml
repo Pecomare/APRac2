@@ -95,6 +95,13 @@ Ratchet & Clank 2:
   # Makes it so that every moonstone in Grelbin is a check.
   moonstones_as_locations: false
 
+  # How many moonstones are required to complete a location.
+  #
+  # You can define additional values between the minimum and maximum values.
+  # Minimum value is 1
+  # Maximum value is 10
+  moonstone_count_per_check: 5
+
   # In the vanilla game, only the first challenge and the race challenge completed perfectly give an item as a
   # reward. If enabled, this option makes all spaceship challenges reward an item on first completion.
   extra_spaceship_challenge_locations: false
